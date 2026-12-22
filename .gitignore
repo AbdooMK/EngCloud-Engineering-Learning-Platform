@@ -1,0 +1,44 @@
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Videos
+*.mp4
+*.m4v
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Audio recordings
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.wma
+
+# PDF documents
+*.pdf
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Local database backups
+*.sql
+!/database/schema.sql
+!/database/seed-demo.sql
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db

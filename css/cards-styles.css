@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root{
+    --main-cards-color: #13182C;
+}
+/* [Start Recoridings Card] */
+.recording-card-wrapper *,
+.books-card-wrapper *{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+ a,
+.books-card-wrapper a{
+    text-decoration: none;
+}
+.recording-card-wrapper{
+    width: 26rem;
+    background-color: var(--main-cards-color);
+    border-radius: 18px;
+    padding: 20px 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.books-card-wrapper .data-wrapper{
+    width: 500px;
+}
+.recording-card-wrapper a .data-wrapper{
+    width: 243px;
+}
+.data-wrapper .record-name,
+.data-wrapper .record-description{
+    font-family: 'Poppins', sans-serif;
+}
+.data-wrapper .record-name{
+    color: #fff;
+    font-size: 1.2rem;
+    line-break: anywhere;
+    font-weight: 500;
+}
+.data-wrapper .record-description{
+    color: #ffffff9c;
+    font-size: 1rem;
+    font-weight: 300;
+}
+.btns-wrapper .download-btn{
+    margin-top: 7px;
+}
+.download-btn{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 15px;
+    background-color: #0000006e;
+    border-radius: 20px;
+    outline: 3px solid transparent;
+    transition: 0.4s;
+}
+.download-btn:hover{
+    outline: 3px solid #ffffff79;
+}
+.download-btn h6{
+    font-family: 'Cairo', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+}
+.download-btn img{
+    width: 1.4rem;
+}
+
+/* [End Recoridings Card] */
+.books-card-wrapper{
+    display: flex;
+    flex-direction: column;
+    width: 20rem;
+    background-color: var(--main-cards-color);
+    border-radius: 18px;
+}
+
+.img-holder{
+    height: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 10px;
+    border-radius: 10px;
+    background-color: #13182c5e;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+.textarea-wrapper{
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}

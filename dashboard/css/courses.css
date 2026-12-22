@@ -1,0 +1,384 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: var(
+    --colors-main-grad,
+    linear-gradient(180deg, #051937 0%, #004d7a 100%)
+  );
+  width: 100%;
+  margin: 0px;
+  padding: 0;
+  direction: rtl;
+}
+a {
+  color: aliceblue;
+  text-decoration: none;
+  cursor: url("../images/custom-cursor.png"), auto;
+}
+/* [Start Header] */
+header {
+  direction: rtl;
+  display: flex;
+  font-family: "Cairo", sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  height: 150px;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+}
+header a {
+  transition: 0.4s;
+}
+header .active {
+  color: #004d7a;
+  background-color: transparent;
+}
+header a:hover {
+  color: #004d7a;
+}
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 68px;
+  color: aliceblue;
+  align-items: center;
+  justify-content: space-around;
+  padding-right: 0px;
+  padding-left: 0px;
+  margin: 0;
+}
+img.img2 {
+  width: 105px;
+}
+/* ===========================logout icon================================= */
+.box {
+  display: flex;
+  width: 13rem;
+  justify-content: space-between;
+}
+.group {
+  background-color: #00000033;
+  border-radius: 80px;
+  width: 5rem;
+  height: 5rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.group:hover {
+  background-color: #ffffffbf;
+  border-radius: 80px;
+  width: 5rem;
+  height: 5rem;
+  cursor: pointer;
+}
+.group img {
+  position: relative;
+  top: 0.7rem;
+  right: 1.3rem;
+  cursor: pointer;
+}
+.wrongInput {
+  padding-top: 2px;
+  position: absolute;
+  color: red;
+  font-weight: 600;
+  font-size: 1.6em;
+}
+/* ========================================================end logot icon=========================================== */
+/* [End Header] */
+/* [Start Accordion] */
+/* ==========================================================حاجات عبضو ضافها عشان يشتغل ======== */
+.year {
+  width: 90%;
+  margin: 1rem auto;
+  display: flex;
+}
+.year h4 {
+  display: inline-block;
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bolder;
+  margin-left: 2.5rem;
+  font-family: "Cairo", sans-serif;
+}
+.input-box.grade-department {
+  margin: auto 0;
+}
+select#inputGroupSelect01 {
+  background-color: #13182c;
+  color: #fff;
+  font-size: 2rem;
+  height: 4rem;
+  border: 0;
+}
+form {
+  display: flex;
+}
+input[type="submit"] {
+  background-color: #13182c;
+  border: 0;
+  border-radius: 5px;
+  color: white;
+  font-size: 1.5rem;
+  width: 6rem;
+  margin-right: 2rem;
+  transition: color 0.5s, background-color 0.5s;
+}
+input[type="submit"]:hover {
+  background-color: #fff;
+  border: 0;
+  border-radius: 5px;
+  color: #13182c;
+  font-size: 1.5rem;
+  width: 6rem;
+  margin-right: 2rem;
+}
+.bor {
+  border-bottom: 2px solid white;
+  padding-bottom: 1rem;
+  margin-bottom: 4rem;
+  margin-top: 3rem;
+}
+.container {
+  margin: 0rem 0rem 5rem 0rem;
+}
+.container p {
+  margin-right: 9rem;
+}
+/* ==================================================================================== */
+.courses-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.main-courses * {
+  font-family: "Cairo", sans-serif;
+}
+.main-courses {
+  font-size: 40px;
+  width: 80%;
+  margin: auto;
+  position: relative;
+  color: #fff;
+  border-bottom: 3px solid #fff;
+  margin-bottom: 50px;
+  transition: 1s;
+}
+@media (max-width: 1575px) {
+  .main-courses {
+    width: 90%;
+  }
+}
+@media (max-width: 1390px) {
+  .main-courses {
+    width: 95%;
+  }
+}
+.main-courses .title {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 0 50px 0;
+}
+.main-courses .title i,
+.main-courses .title h3 {
+  display: inline-block;
+  color: #fff;
+  font-size: 3rem;
+  font-weight: bolder;
+}
+.main-courses .title i {
+  padding: 0 20px;
+}
+.main-courses .courses-container {
+  max-height: 0;
+  overflow: hidden;
+  transition: 1s ease;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+.main-courses.active .courses-container {
+  max-height: fit-content;
+  padding: 30px 0;
+}
+.main-courses .title i {
+  transition: transform 0.5s ease-in-out;
+}
+.main-courses.active .title i {
+  transform: rotate(180deg);
+}
+/* [Start Card] */
+.card {
+  background: linear-gradient(180deg, #010101 0%, #001931 100%);
+  width: 400px;
+  height: 300px;
+  font-size: 15px;
+  color: white;
+  padding: 20px;
+  border-radius: 17px;
+  display: flex;
+  flex-direction: column;
+  direction: ltr;
+  border: none;
+  outline: 3px solid transparent;
+  transition: 0.5s;
+  cursor: url("../images/custom-cursor.png"), auto;
+}
+.card:hover {
+  outline: 3px solid #ffffff56;
+}
+.card i {
+  color: #004d7a;
+  font-size: 2.5rem;
+}
+.card .course {
+  font-size: 25px;
+  font-weight: 600;
+}
+.card .doctor {
+  font-size: 20px;
+  font-weight: 400;
+}
+.sub-p {
+  font-size: 15px;
+  color: #ececec 66.67%;
+  overflow-x: hidden;
+}
+/* ===========================================================================حاجات عبضو ضافها========== */
+/* width */
+.sub-p::-webkit-scrollbar {
+  width: 5px;
+}
+
+/* Track */
+.sub-p::-webkit-scrollbar-track {
+  background: linear-gradient(180deg, #001931 0%, #004d7a 100%);
+  border-radius: 5px;
+  height: 5px;
+}
+
+/* Handle */
+.sub-p::-webkit-scrollbar-thumb {
+  background: #004d7a;
+  border-radius: 5px;
+}
+
+/* Handle on hover */
+.sub-p::-webkit-scrollbar-thumb:hover {
+  background: #005a8e;
+}
+.shodata {
+  background-color: #010c17;
+  padding: 0.6rem;
+  border-radius: 21px;
+  color: #d2e3f4;
+  transition: color 0.5s, background-color 0.8s;
+}
+.shodata:hover {
+  background-color: #d2e3f4;
+  color: #010c17;
+  padding: 0.6rem;
+  border-radius: 21px;
+}
+/* ========================================================================================================== */
+.i2 {
+  font-size: 50px;
+  color: #004d7a;
+  margin: 10px;
+}
+/* Start Footer */
+footer {
+  position: relative;
+  overflow: hidden;
+  background-color: #fff;
+}
+footer a {
+  text-decoration: none;
+}
+footer .another-container {
+  width: 100%;
+  height: 384px;
+  padding-right: 46px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 34px;
+  display: inline-flex;
+}
+footer .text-section {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  justify-content: center;
+  margin-right: 72px;
+}
+
+footer .header {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 36px;
+  font-family: "Cairo";
+  font-weight: 700;
+  word-wrap: break-word;
+  color: black;
+  text-align: center;
+}
+
+footer .main-link {
+  color: #004d7a;
+}
+
+footer .icons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 36px;
+}
+
+footer .icon {
+  width: 87.59px;
+  height: 87.59px;
+  position: relative;
+}
+footer #icon {
+  display: flex;
+  padding: 0px 17px;
+  align-items: center;
+  gap: 36px;
+  margin-top: 37px;
+}
+footer .team-logo {
+  position: absolute;
+  width: 200px;
+  left: 10%;
+  top: 20%;
+}
+footer .team-logo2 {
+  position: absolute;
+  width: 352px;
+  left: -52px;
+  bottom: -75px;
+  opacity: 0.3;
+}
+footer .shorts a {
+  color: #000;
+  transition: 0.4s;
+}
+footer .shorts a:hover {
+  color: #004d7a;
+}
+/* End Footer */

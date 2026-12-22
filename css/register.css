@@ -1,0 +1,319 @@
+:root {
+  --primary-color: #003a5c;
+  --secondary-color: #00a1ff;
+}
+/* 1. Start General */
+body {
+  background: var(
+    --colors-main-grad,
+    linear-gradient(180deg, #051937 0%, #004d7a 100%)
+  );
+  width: 100%;
+  height: 100%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-sizing: border-box;
+  font-family: Cairo;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  cursor: url("../images/custom-cursor.png"), auto;
+}
+button {
+  border: none;
+}
+/* End General */
+/* 2. Start Header */
+header {
+  direction: rtl;
+  display: flex;
+  justify-content: space-around;
+  padding-top: 38px;
+  font-size: 1.6rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+header ul {
+  display: flex;
+  gap: 68px;
+  color: aliceblue;
+  padding: 0;
+}
+header a {
+  color: #fff;
+  transition: 0.3s;
+  text-decoration: none;
+}
+header a:hover {
+  color: #004d7a;
+}
+.BUTT button {
+  border: none !important;
+}
+.BUTT a {
+  font-weight: 700;
+}
+.BUTT button {
+  background: none;
+}
+.BUTT .first {
+  padding: 1px 10px;
+  background-color: transparent;
+  color: var(--colors-primary-500, #004d7a);
+  border-radius: 8px;
+  border: 3px solid var(--colors-primary-500, #004d7a);
+  width: 160px;
+  height: 43px;
+  transition: 0.4s;
+  margin-left: 10px;
+}
+.BUTT .first:hover {
+  background-color: transparent;
+  color: #fff;
+  border: 3px solid #fff;
+}
+.BUTT .second {
+  padding: 1px 10px;
+  color: #fff;
+  background-color: #004d7a;
+  border-radius: 8px;
+  border: 3px solid var(--colors-primary-500, #004d7a);
+  width: 160px;
+  height: 43px;
+  transition: 0.4s;
+}
+.BUTT .second:hover {
+  background-color: #fff;
+  color: #004d7a;
+  border: 3px solid #fff;
+}
+/* End Header */
+/* [01] START LOGIN */
+.form-section {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem 0;
+}
+.wrapper {
+  position: relative;
+  z-index: 99;
+  width: 500px !important;
+  height: 40rem;
+  background: rgba(255, 255, 255, 0.7);
+  border: 3px solid var(--primary-color);
+  border-radius: 30px;
+  overflow: hidden; /* to hide any extras from the shape */
+  animation: slideRight 0.7s ease-out forwards;
+  opacity: 0;
+  animation-delay: 0.2s;
+}
+.wrapper .form-box {
+  top: 0;
+  max-width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.wrapper .form-box.login {
+  left: 0;
+  padding: 0 2rem; /* we have a proplem here that we cannot increase the padding or it will take more than 50% width 
+                        [SOLVED] Using max width instead*/
+}
+.form-box h2 {
+  text-align: center;
+  color: var(--primary-color);
+  font-weight: 1000;
+  font-size: 2rem;
+}
+.form-box .input-box {
+  position: relative;
+  margin: 1.5rem 0;
+  width: 100%;
+  height: 3.12rem;
+}
+.form-box .input-box input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  outline: none;
+  color: black;
+  font-size: 1rem;
+  font-weight: 600;
+  padding-right: 18px;
+  border-bottom: 3px solid var(--primary-color);
+}
+.notFound {
+  color: red;
+  font-weight: 600;
+  font-size: 1.2em;
+  padding: 2px 20px;
+  border-radius: 10px;
+  background: #ff00002e;
+  margin: 5px 0;
+}
+.wrongInput {
+  padding-top: 2px;
+  position: absolute;
+  color: red;
+  font-weight: 600;
+  font-size: 0.6em;
+}
+.form-box .input-box label {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: 500;
+  font-size: 1.2em;
+  pointer-events: none;
+  transform: translateY(-60%);
+  transition: 0.5s;
+}
+.form-box .input-box input:focus,
+.form-box .input-box input:valid {
+  border-bottom: 3px solid var(--secondary-color);
+}
+.form-box .input-box input:focus ~ label,
+.form-box .input-box input:valid ~ label {
+  top: -5px;
+  color: var(--secondary-color);
+}
+.form-box .input-box i {
+  position: absolute;
+  font-size: 1.2em;
+  top: 50%;
+  right: 0;
+  color: var(--primary-color);
+  transform: translateY(-50%);
+  transition: 0.5s;
+}
+.form-box .input-box input:focus ~ i,
+.form-box .input-box input:valid ~ i {
+  color: var(--secondary-color);
+}
+.form-box .btn {
+  position: relative;
+  width: 100%;
+  height: 3.5rem;
+  border: 3px solid var(--primary-color);
+  border-radius: 3rem;
+  background: transparent;
+  color: var(--primary-color);
+  cursor: url("../images/custom-cursor.png"), auto;
+  font-size: 1.3rem;
+  font-weight: bolder;
+  transition: 0.5s;
+  margin-top: 1rem;
+}
+.form-box .btn:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+.form-box .logregister-link {
+  font-size: 1rem;
+  color: var(--primary-color);
+  text-align: center;
+  font-weight: 900;
+  margin: 1rem 0;
+}
+.form-box .logregister-link p a {
+  position: relative;
+  text-decoration: none;
+  color: var(--secondary-color);
+  font-size: 1em;
+  font-weight: 900;
+}
+.form-box .logregister-link p a::before {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--secondary-color);
+  transform-origin: bottom right;
+  transform: scaleX(0);
+  transition: transform 0.5s ease;
+}
+
+.form-box .logregister-link p a:hover::before {
+  transform-origin: bottom left;
+  transform: scaleX(1);
+}
+/* START KEYFRAMES ANIMATION */
+@keyframes slideRight {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes slideLeft {
+  0% {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes slideTop {
+  0% {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes slideBottom {
+  0% {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes horizMove {
+  0% {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes scaleUp {
+  0% {
+    scale: 0;
+    opacity: 0;
+  }
+  100% {
+    scale: 1;
+    opacity: 1;
+  }
+}

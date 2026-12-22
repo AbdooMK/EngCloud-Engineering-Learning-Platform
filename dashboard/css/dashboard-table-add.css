@@ -1,0 +1,294 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+:root {
+  --primary-color: #1f2644;
+  --primary-color-500: #283158;
+  --secondary-color: #00a1ff;
+  --background-color: #13182c;
+}
+* {
+  padding: 0;
+  margin: 0;
+  outline: none;
+  border: none;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--background-color);
+  font-family: "Cairo", sans-serif;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+/* [Start Header] */
+header {
+  background-color: var(--primary-color);
+}
+header .navBar {
+  width: 90%;
+  height: 114px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row-reverse;
+}
+header .navBar ul {
+  display: flex;
+  width: 85%;
+  height: 100%;
+  justify-content: space-between;
+  align-items: center;
+  direction: rtl;
+}
+header .navBar ul li {
+  height: 100%;
+  width: 100%;
+}
+header .navBar ul a {
+  height: 100%;
+  width: 100%;
+  font-family: "Cairo", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s ease-in-out;
+}
+header .navBar ul a:hover {
+  color: var(--secondary-color);
+  background-color: var(--primary-color-500);
+}
+header .navBar img {
+  width: 110px;
+}
+/* [End Header] */
+
+/* [Start Dashbord Body] */
+.dashboard-body {
+  width: 96%;
+  height: 100%;
+  margin: 100px auto;
+}
+.dashboard-body .row {
+  padding: 0 !important;
+  gap: 30px;
+  justify-content: center;
+}
+.form-section {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.wrapper {
+  direction: rtl;
+  position: relative;
+  z-index: 99;
+  width: 35rem !important;
+  height: fit-content;
+  background: var(--primary-color);
+  border-radius: 30px;
+  overflow: hidden; /* to hide any extras from the shape */
+}
+/* .form-box.login form {
+  width: 50%;
+} */
+.wrapper .form-box {
+  top: 0;
+  max-width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.wrapper .form-box.login {
+  left: 0;
+  padding: 0 3.14rem; /* we have a proplem here that we cannot increase the padding or it will take more than 50% width 
+                      [SOLVED] Using max width instead*/
+}
+.title {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+.form-box h2 {
+  text-align: center;
+  color: #ffff;
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+.form-box .input-box {
+  position: relative;
+  margin: 1.5rem 0;
+  width: 100%;
+  height: 3.12rem;
+}
+.form-box .input-box input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  outline: none;
+  color: #ffff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding-left: 18px;
+  border-bottom: 3px solid #ffff;
+}
+.notFound {
+  color: red;
+  font-weight: 600;
+  font-size: 1.2em;
+  padding: 2px 20px;
+  border-radius: 10px;
+  background: #ff00002e;
+  margin: 5px 0;
+}
+.wrongInput {
+  padding-top: 2px;
+  position: absolute;
+  color: red;
+  font-weight: 600;
+  font-size: 0.6em;
+}
+.filter .form-select {
+  direction: rtl;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.2em;
+  padding: 10.5px 8px;
+  background-color: var(--background-color);
+  border: none;
+  border-radius: 9.5px;
+  background-position: left 0.75rem center;
+  background-size: 16px 12px;
+  --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+.filter .form-select.year {
+  width: 100px;
+}
+.form-box .input-box label {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  color: #ffff;
+  font-weight: 500;
+  font-size: 1.2em;
+  pointer-events: none;
+  transform: translateY(-60%);
+  transition: 0.5s;
+}
+.form-box .input-box input:focus,
+.form-box .input-box input:valid {
+  border-bottom: 3px solid var(--secondary-color);
+}
+.form-box .input-box input:focus ~ label,
+.form-box .input-box input:valid ~ label {
+  top: -5px;
+  color: var(--secondary-color);
+}
+.form-box .input-box i {
+  position: absolute;
+  font-size: 1.2em;
+  top: 50%;
+  left: 0;
+  color: #ffff;
+  transform: translateY(-50%);
+  transition: 0.5s;
+}
+.form-box .input-box input:focus ~ i,
+.form-box .input-box input:valid ~ i {
+  color: var(--secondary-color);
+}
+.double-field {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+.first-field,
+.second-field {
+  width: 50%;
+}
+.form-box .btn {
+  position: relative;
+  width: 100%;
+  height: 3.5rem;
+  border: 3px solid #ffff;
+  border-radius: 3rem;
+  background: transparent;
+  color: #ffff;
+  cursor: url("../images/custom-cursor.png"), auto;
+  font-size: 1.3rem;
+  font-weight: bolder;
+  transition: 0.5s;
+  margin-top: 1rem;
+  margin-bottom: 50px;
+}
+.form-box .btn:hover {
+  background-color: #ffff;
+  color: var(--primary-color);
+}
+
+/* .custum-file-upload {
+  height: 170px;
+  width: 195px;
+  display: flex;
+  flex-direction: column;
+  align-items: space-between;
+  gap: 8px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #cacaca;
+  background-color: rgba(255, 255, 255, 1);
+  border-radius: 10px;
+  box-shadow: 0px 48px 35px -48px rgba(0,0,0,0.1);
+}
+
+.custum-file-upload .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custum-file-upload .icon svg {
+  height: 80px;
+  fill: rgba(75, 85, 99, 1);
+}
+
+.custum-file-upload .text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custum-file-upload .text span {
+  font-weight: 400;
+  color: rgba(75, 85, 99, 1);
+}
+
+.custum-file-upload input {
+  display: none;
+} */
+.filter {
+  margin: 2rem;
+}
+form p {
+  color: white;
+  font-size: 21px;
+}
+form hr {
+  color: white;
+  opacity: 1;
+}

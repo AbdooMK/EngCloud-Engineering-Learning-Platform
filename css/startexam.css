@@ -1,0 +1,307 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: var(
+    --colors-main-grad,
+    linear-gradient(180deg, #051937 0%, #004d7a 100%)
+  );
+  width: 100%;
+  margin: 0px;
+  padding: 0;
+  direction: rtl;
+}
+a {
+  color: aliceblue;
+  text-decoration: none;
+  cursor: url("../images/custom-cursor.png"), auto;
+}
+/* [Start Header] */
+header {
+  direction: rtl;
+  display: flex;
+  font-family: "Cairo", sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  height: 150px;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+}
+header a {
+  transition: 0.4s;
+}
+header .active {
+  color: #004d7a;
+  background-color: transparent;
+}
+header a:hover {
+  color: #004d7a;
+}
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 68px;
+  color: aliceblue;
+  align-items: center;
+  justify-content: space-around;
+  padding-right: 0px;
+  padding-left: 0px;
+  margin: 0;
+}
+img.img2 {
+  width: 105px;
+}
+/* [End Header] */
+.exam-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  direction: ltr;
+  margin-bottom: 100px;
+}
+.main-exam * {
+  font-family: "Cairo", sans-serif;
+}
+.main-exam {
+  font-size: 40px;
+  width: 80%;
+  margin: auto;
+  position: relative;
+  color: #fff;
+  margin-bottom: 50px;
+  transition: 1s;
+  height: fit-content;
+}
+@media (max-width: 1575px) {
+  .main-courses {
+    width: 90%;
+  }
+}
+@media (max-width: 1390px) {
+  .main-courses {
+    width: 95%;
+  }
+}
+.main-exam .title {
+  width: 100%;
+  align-items: center;
+  padding: 0 0 50px 0;
+}
+.exam-container {
+  margin-top: 66px;
+  font-size: 24px;
+}
+.title h5 {
+  margin-bottom: -28px;
+}
+#timer {
+  border-top: 3px solid #fff;
+}
+#timer p {
+  position: absolute;
+  right: 1px;
+  font-size: 20px;
+}
+/* questions */
+.main {
+  position: relative;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: fit-content;
+}
+.question1{
+  height: fit-content;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.exam-container p {
+  font-size: 33px;
+  font-weight: 100;
+  span {
+    display: inline-block;
+    width: 51px;
+    height: 51px;
+    background-color: #004d7a;
+    color: white;
+    border-radius: 6px;
+    margin-right: 15px;
+    text-align: center;
+    font-weight: 600;
+  }
+}
+.question1 button {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding: 17px;
+  width: 500px;
+  height: fit-content;
+  border: white 1px solid;
+  border-radius: 15px;
+  color: #004d7a;
+  transition: 0.4s ease;
+  outline: 3px solid transparent;
+  cursor: url('../images/custom-cursor2.png'), auto;
+  span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 41px;
+    height: 40px;
+    background-color: #004d7a;
+    color: white;
+    border-radius: 6px;
+  }
+}
+.question1 button:hover{
+  outline: 3px solid #004d7a;
+}
+.question1 p{
+  width: 100%;
+  text-align: left;
+  margin: 0;
+  font-size: 26px;
+  font-weight: 400;
+  font-family: "Cairo", sans-serif;
+}
+
+#NP {
+  margin-top: 50px;
+  gap: 20px;
+  display: flex;
+  justify-content: center;
+  button {
+    padding: 17px;
+    width: 271px;
+    height: 70px;
+    border: white 3px solid;
+    border-radius: 15px;
+    color: #004d7a;
+    margin-right: 18px;
+    background-color: transparent;
+  }
+  p {
+    font-size: 33px;
+    font-weight: 600;
+    color: white;
+    margin-top: -9px;
+  }
+  #N {
+    margin: 0;
+    background-color: #004d7a;
+    border: #004d7a 3px solid;
+  }
+  #P {
+    margin: 0;
+  }
+}
+.question1 button.selected {
+  color: #ffffff;
+  border: 1px solid white;
+  background-color: #004d7a;
+  outline: 3px solid transparent;
+  transition: 0.4s;
+}
+.question1 button.selected:hover{
+  outline: 3px solid white;
+}
+
+.question1 button.selected span {
+  background-color: #ffffff;
+  color: #004d7a;
+}
+
+/* Start Footer */
+footer {
+  position: relative;
+  overflow: hidden;
+  background-color: #fff;
+}
+footer a {
+  text-decoration: none;
+}
+footer .another-container {
+  width: 100%;
+  height: 384px;
+  padding-right: 46px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 34px;
+  display: inline-flex;
+}
+footer .text-section {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  justify-content: center;
+  margin-right: 72px;
+}
+
+footer .header {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 36px;
+  font-family: "Cairo";
+  font-weight: 700;
+  word-wrap: break-word;
+  color: black;
+  text-align: center;
+}
+
+footer .main-link {
+  color: #004d7a;
+}
+
+footer .icons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 36px;
+}
+
+footer .icon {
+  width: 87.59px;
+  height: 87.59px;
+  position: relative;
+}
+footer #icon {
+  display: flex;
+  padding: 0px 17px;
+  align-items: center;
+  gap: 36px;
+  margin-top: 37px;
+}
+footer .team-logo {
+  position: absolute;
+  width: 200px;
+  left: 10%;
+  top: 20%;
+}
+footer .team-logo2 {
+  position: absolute;
+  width: 352px;
+  left: -52px;
+  bottom: -75px;
+  opacity: 0.3;
+}
+footer .shorts a {
+  color: #000;
+  transition: 0.4s;
+}
+footer .shorts a:hover {
+  color: #004d7a;
+}
+/* End Footer */

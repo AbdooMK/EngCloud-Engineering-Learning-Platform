@@ -1,0 +1,400 @@
+body {
+  background: linear-gradient(180deg, #000 0%, #002835 100%);
+  width: 100%;
+  height: 100%;
+  margin: 0px;
+  padding: 0;
+  /* display: grid; */
+}
+a {
+  cursor: url("../images/custom-cursor.png"), auto;
+}
+header {
+  direction: rtl;
+  display: flex;
+  font-family: "Cairo", sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  height: 150px;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+}
+header a {
+  transition: 0.4s;
+}
+header .active {
+  color: #004d7a;
+  background-color: transparent;
+}
+header a:hover {
+  color: #004d7a;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 68px;
+  color: aliceblue;
+  align-items: center;
+  justify-content: space-around;
+  padding-right: 0px;
+  padding-left: 0px;
+  margin: 0;
+}
+img.img2 {
+  width: 105px;
+}
+/* ===========================================================حااجات عبضو ضافاها=========================== */
+.year {
+  width: 90%;
+  margin: 3rem auto;
+  display: flex;
+  direction: rtl;
+}
+.year h4 {
+  display: inline-block;
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bolder;
+  margin-left: 2.5rem;
+  font-family: "Cairo", sans-serif;
+}
+.input-box.grade-department {
+  margin: auto 0;
+}
+select#inputGroupSelect01 {
+  background-color: #13182c;
+  color: #fff;
+  font-size: 2rem;
+  height: 4rem;
+  border: 0;
+}
+form {
+  display: flex;
+}
+input[type="submit"] {
+  background-color: #13182c;
+  border: 0;
+  border-radius: 5px;
+  color: white;
+  font-size: 1.5rem;
+  width: fit-content;
+  margin-right: 2rem;
+  transition: color 0.5s, background-color 0.5s;
+}
+input[type="submit"]:hover {
+  background-color: #fff;
+  border: 0;
+  border-radius: 5px;
+  color: #13182c;
+  font-size: 1.5rem;
+  width: fit-content;
+  margin-right: 2rem;
+}
+/* ====================================================================================================== */
+
+/* start section nav*/
+.nav {
+  /* height: 95px; */
+  border-radius: 26px;
+  border: 4px solid var(--colors-primary-500, #004d7a);
+  display: flex;
+  padding: 0.8rem 1.4rem;
+  justify-content: center;
+  align-items: center;
+  font-family: "Cairo", sans-serif;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  width: fit-content;
+  margin: auto;
+  margin-bottom: 20px;
+  /* margin-left: 18%;
+    margin-bottom: 20px;
+    margin-top: 28px; */
+}
+.elements {
+  list-style: none;
+  display: flex;
+  gap: 5rem;
+  background-color: transparent;
+  color: aliceblue;
+  padding: 10px 15px;
+  transition: 0.4s;
+  border-radius: 0.7rem;
+}
+.elements:hover {
+  background-color: var(--colors-primary-500, #004d7a);
+  color: aliceblue;
+}
+.active {
+  border-radius: 0.7rem;
+  background-color: var(--colors-primary-500, #004d7a);
+  color: aliceblue;
+  padding: 0.7rem;
+}
+a {
+  color: aliceblue;
+  text-decoration: none;
+}
+a:hover {
+  color: aliceblue;
+}
+
+/* start summaries / cards */
+div.row {
+  display: flex;
+  width: 80%;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px 0;
+}
+@media (max-width: 1400px) {
+  div.row {
+    width: 75%;
+  }
+}
+@media (max-width: 1200px) {
+  div.row {
+    width: 90%;
+  }
+}
+#fcard {
+  border-radius: 25px;
+  background: linear-gradient(180deg, #051937 0%, #004d7a 100%);
+  transition: 0.4s;
+  border: none;
+  outline: 3px solid transparent;
+  margin-bottom: 2rem;
+}
+#fcard:hover {
+  outline: 3px solid #ffffff3b;
+}
+#myimg {
+  width: 95%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 3.5%;
+  border-radius: 12px;
+}
+.card-body {
+  display: flex;
+  justify-content: space-between;
+}
+
+#studied {
+  width: 52px;
+  height: 71px;
+  border-radius: 15px;
+  background: linear-gradient(-46deg, #091c3e 0%, #164361 164%);
+  border: 1px solid #0f2e4e;
+  transition: 0.4s ease-in-out;
+  p {
+    font-size: 8px;
+  }
+}
+
+#Download {
+  width: 54px;
+  height: 71px;
+  border-radius: 15px;
+  border: 1px solid #0f2e4e;
+  background: linear-gradient(-46deg, #091c3e 0%, #164361 164%);
+  transition: 0.4s ease-in-out;
+  p {
+    font-size: 8px;
+  }
+}
+svg {
+  width: 75%;
+  height: 50%;
+  margin-top: 7px;
+}
+#studied:hover,
+#Download:hover {
+  background: white;
+  p {
+    color: #0f2e4e;
+  }
+  svg path {
+    stroke: #0f2e4e;
+  }
+}
+
+.card-body h5 {
+  color: white;
+  font-size: 21px;
+}
+.card-body p {
+  color: white;
+  font-size: 13px;
+}
+
+div.col-4:hover {
+  outline: 1px solid rgba(240, 248, 255, 0.315);
+}
+
+.notes p {
+  color: aliceblue;
+  margin-left: 16px;
+  font-size: 24px;
+  margin-right: 62px;
+  margin-top: 21px;
+}
+.notes .p span {
+  font-size: 14px;
+}
+
+/* start notes */
+.notes p {
+  border-radius: 26px;
+  border: 4px solid var(--colors-primary-500, #004d7a);
+  display: flex;
+  padding: 25px 34px;
+  justify-content: center;
+  align-items: center;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  width: 64%;
+  margin-left: 18%;
+  padding-bottom: 10px;
+  line-height: 25px;
+  text-align: center;
+}
+.notes div.molahza {
+  width: 64%;
+  display: flex;
+  padding: 30px 25px;
+  justify-content: center;
+  align-items: center;
+  font-family: "Cairo", sans-serif;
+  color: aliceblue;
+  margin-left: 18%;
+  margin-bottom: -45px;
+  margin-top: 28px;
+}
+.notes div.molahza h3.n1 {
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  font-size: 50px;
+  display: flex;
+  flex: 1 0 0;
+}
+.notes div.molahza h3.n2 {
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  font-size: 50px;
+}
+
+/* Start Footer */
+footer {
+  position: relative;
+  overflow: hidden;
+  background-color: #fff;
+}
+footer a {
+  text-decoration: none;
+}
+.another-container {
+  width: 100%;
+  height: 384px;
+  padding-right: 46px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 34px;
+  display: inline-flex;
+}
+.text-section {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  justify-content: center;
+  margin-right: 72px;
+}
+
+.header {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 36px;
+  font-family: Cairo;
+  font-weight: 700;
+  word-wrap: break-word;
+  color: black;
+  text-align: center;
+}
+
+.main-link {
+  color: #004d7a;
+}
+
+.icons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 36px;
+}
+
+.icon {
+  width: 87.59px;
+  height: 87.59px;
+  position: relative;
+}
+#icon {
+  display: flex;
+  padding: 0px 17px;
+  align-items: center;
+  gap: 36px;
+  margin-top: 37px;
+  margin-left: -325px;
+}
+.team-logo {
+  position: absolute;
+  width: 200px;
+  left: 16%;
+  top: 20%;
+}
+.team-logo2 {
+  position: absolute;
+  width: 352px;
+  left: 1px;
+  bottom: -1px;
+  opacity: 0.3;
+}
+.shorts a {
+  color: #000;
+  transition: 0.4s;
+}
+.shorts a:hover {
+  color: #004d7a;
+}
+h2 {
+  color: #767676;
+  font-family: Inter;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 500;
+  margin-left: -171%;
+  margin-bottom: -3rem;
+}
+
+/* End Footer */
+/* ================================================================================================ */
+.btons {
+  display: flex;
+  justify-content: space-around;
+  width: 8rem;
+  margin-left: 1rem;
+}
+.fdiv {
+  width: 50%;
+}
+
+/* ============================================================================================================ */

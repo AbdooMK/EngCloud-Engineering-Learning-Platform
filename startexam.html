@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="assets/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/fontawesome/all.min.css" />
+  <link rel="stylesheet" href="assets/fontawesome/fontawesome.min.css" />
+  <link rel="stylesheet" href="assets/bootstrap-icons-1.10.5/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&display=swap"
+    rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/cursor.css" />
+  <link rel="stylesheet" href="css/startexam.css" />
+  <link rel="icon" type="image/x-icon" href="images/logo.ico" />
+  <link rel="stylesheet" href="assets/animate/animate.css" />
+  <title>Exam</title>
+</head>
+
+<body>
+  <!-- start header -->
+  <header>
+    <div style="display: flex; flex-wrap: wrap">
+      <ul>
+        <a href="courses.php">
+          <li>الكورسات</li>
+        </a>
+        <a href="availableexams.html">
+          <li class="active">الامتحانات</li>
+        </a>
+        <a href="news.html">
+          <li style="width: 114px">اخر الاخبار</li>
+        </a>
+        <a href="#">
+          <li>التسليمات</li>
+        </a>
+      </ul>
+    </div>
+    <img src="images/logo.png" class="img2" />
+  </header>
+  <!-- end header -->
+  <!--start exam -->
+  <div class="exam-body">
+    <section class="main-exam active">
+      <div class="title">
+        <h1>Automatic Control Systems</h1>
+        <h5>Dr. Abdelfatah</h5>
+      </div>
+      <div id="timer">
+        <p>Time Left: <span id="time"></span></p>
+      </div>
+      <div class="exam-container">
+        <div class="question">
+          <p><span>1</span> What is Control System?</p>
+          <div class="d-flex main">
+            <div class="question1">
+              <button onclick="selectChoice('Q1', 'A')" id="Q1A">
+                <span>A</span>
+                <p>First Choice</p>
+              </button>
+              <button onclick="selectChoice('Q1', 'B')" id="Q1B">
+                <span>B</span>
+                <p>Second Choice</p>
+              </button>
+              <button onclick="selectChoice('Q1', 'C')" id="Q1C">
+                <span>C</span>
+                <p>Third Choice</p>
+              </button>
+              <button onclick="selectChoice('Q1', 'D')" id="Q1D">
+                <span>D</span>Fourth Choice
+              </button>
+            </div>
+            <div class="image">
+              <img src="images/111.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="question" style="display: none">
+          <p>
+            <span>2</span> Which of the following is not the feature of a
+            modern control system?
+          </p>
+          <div class="d-flex main">
+            <div class="question1">
+              <button onclick="selectChoice('Q2', 'A')" id="Q2A">
+                <span>A</span> First Choice
+              </button>
+              <button onclick="selectChoice('Q2', 'B')" id="Q2B">
+                <span>B</span> Second Choice
+              </button>
+              <button onclick="selectChoice('Q2', 'C')" id="Q2C">
+                <span>C</span>Third Choice
+              </button>
+              <button onclick="selectChoice('Q2', 'D')" id="Q2D">
+                <span>D</span>Fourth Choice
+              </button>
+            </div>
+            <div class="image">
+              <img src="images/111.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="question" style="display: none">
+          <p>
+            <span>3</span> What is the characteristic of a good control
+            system?
+          </p>
+          <div class="d-flex main">
+            <div class="question1">
+              <button onclick="selectChoice('Q3', 'A')" id="Q3A">
+                <span>A</span> First Choice
+              </button>
+              <button onclick="selectChoice('Q3', 'B')" id="Q3B">
+                <span>B</span> Second Choice
+              </button>
+              <button onclick="selectChoice('Q3', 'C')" id="Q3C">
+                <span>C</span>Third Choice
+              </button>
+              <button onclick="selectChoice('Q3', 'D')" id="Q3D">
+                <span>D</span>Fourth Choice
+              </button>
+            </div>
+            <div class="image">
+              <img src="images/111.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="question" style="display: none">
+          <p>
+            <span>4</span> Which of the following element is not used in an
+            automatic control system?
+          </p>
+          <div class="d-flex main">
+            <div class="question1">
+              <button onclick="selectChoice('Q4', 'A')" id="Q4A">
+                <span>A</span> First Choice
+              </button>
+              <button onclick="selectChoice('Q4', 'B')" id="Q4B">
+                <span>B</span> Second Choice
+              </button>
+              <button onclick="selectChoice('Q4', 'C')" id="Q4C">
+                <span>C</span>Third Choice
+              </button>
+              <button onclick="selectChoice('Q4', 'D')" id="Q4D">
+                <span>D</span>Fourth Choice
+              </button>
+            </div>
+            <div class="image">
+              <img src="images/111.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="question" style="display: none">
+          <p>
+            <span>5</span>A control system working under unknown random
+            actions is called
+          </p>
+          <div class="d-flex main">
+            <div class="question1">
+              <button onclick="selectChoice('Q5', 'A')" id="Q5A">
+                <span>A</span> First Choice
+              </button>
+              <button onclick="selectChoice('Q5', 'B')" id="Q5B">
+                <span>B</span> Second Choice
+              </button>
+              <button onclick="selectChoice('Q5', 'C')" id="Q5C">
+                <span>C</span>Third Choice
+              </button>
+              <button onclick="selectChoice('Q5', 'D')" id="Q5D">
+                <span>D</span>Fourth Choice
+              </button>
+            </div>
+            <div class="image">
+              <img src="images/111.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div id="NP">
+          <button id="N" onclick="nextQuestion()">
+            <p>Next</p>
+          </button>
+          <button id="P" onclick="previousQuestion()">
+            <p>Previous</p>
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Start Footer -->
+  <footer>
+    <div class="another-container">
+      <div class="text-section">
+        <div class="header">
+          <div class="shorts"><a href="#navcont">تواصل معنا</a></div>
+          <div>-</div>
+          <div class="shorts"><a href="#navteam">فريق العمل</a></div>
+          <div>-</div>
+          <div class="shorts"><a href="#navabout">من نحن </a></div>
+          <div>-</div>
+          <div class="shorts">
+            <span class="main-link">الرئيسيه</span><span> </span>
+          </div>
+        </div>
+        <div class="icons">
+          <div id="icon">
+            <img src="images/facebook.png" alt="" />
+            <img src="images/Twitter.png" />
+            <img src="images/instagram.png" />
+            <img src="images/linkedin.png" />
+          </div>
+        </div>
+      </div>
+      <div class="logo">
+        <img src="images/logo-removebg.png" alt="" class="team-logo" />
+        <img src="images/logo-removebg.png" alt="" class="team-logo2" />
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer -->
+  <div class="cursor"></div>
+  <script src="js/cursor.js"></script>
+  <script src="assets/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/courses-script.js"></script>
+  <script src="assets/fontawesome/all.min.js"></script>
+  <script src="assets/fontawesome/fontawesome.min.js"></script>
+  <!-- timer &next &previous-->
+  <script src="js/startexam.js"></script>
+</body>
+
+</html>
