@@ -1,484 +1,229 @@
-\# EngCloud | Engineering Learning Platform
+<!--
+  EngCloud — Engineering Learning Platform
+  Repository documentation
+-->
 
+<p align="center">
+  <img src="images/logo.png" alt="EngCloud logo" width="150">
+</p>
 
+<h1 align="center">EngCloud</h1>
 
-\*\*A centralized digital learning environment designed to organize, deliver, and manage engineering educational resources.\*\*
+<p align="center">
+  <strong>Engineering Learning Platform</strong><br>
+  A centralized learning space for engineering students, academic resources, and course administration.
+</p>
 
+<p align="center">
+  <a href="https://github.com/AbdooMK/EngCloud-Engineering-Learning-Platform">
+    <img src="https://img.shields.io/badge/Project-EngCloud-2563EB?style=for-the-badge" alt="EngCloud project">
+  </a>
+  <img src="https://img.shields.io/badge/Backend-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-E34F26?style=for-the-badge" alt="Frontend">
+  <img src="https://img.shields.io/badge/UI-Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+</p>
 
+<p align="center">
+  <a href="#about">About</a> •
+  <a href="#features">Features</a> •
+  <a href="#technology">Technology</a> •
+  <a href="#application-flow">Application Flow</a> •
+  <a href="#getting-started">Getting Started</a>
+</p>
 
-EngCloud is a web-based Engineering E-Learning Platform built to support university students throughout their academic journey. It brings course materials, recorded lectures, video lessons, books, summaries, previous exams, and academic announcements into one structured environment.
+---
 
+## About
 
+**EngCloud** is a web-based e-learning platform created to make engineering course resources easier to organize, access, and manage.
 
-The platform organizes educational content around academic departments, specializations, study levels, academic years, and semesters — making it easier for students to find the resources relevant to their curriculum.
+Instead of relying on scattered sources for lecture materials and academic updates, students can use one structured portal to find resources related to their academic program. Content is organized by **department, specialization, study level, academic year, semester, and subject**.
 
+The project combines a student-facing learning portal with an administrative workspace for academic information and resource coordination.
 
+## Features
 
-\---
+### Student Portal
 
-
-
-\## Overview
-
-
-
-Engineering students often rely on multiple disconnected sources to access lecture materials, recordings, academic updates, and study resources.
-
-
-
-EngCloud addresses this challenge by providing a centralized platform where academic content is organized, accessible, and manageable through dedicated student and administrative interfaces.
-
-
-
-The application combines a student-facing learning experience with an administrative workspace for managing educational resources and academic information.
-
-
-
-\## Key Features
-
-
-
-\### Student Experience
-
-
-
-\- \*\*Multi-step Registration:\*\* A guided registration process collecting account details, department, specialization, and university information.
-
-\- \*\*Session-Based Authentication:\*\* Login and logout functionality with protected student pages.
-
-\- \*\*Personalized Course Catalog:\*\* Displays courses according to the student's academic department and study level.
-
-\- \*\*Academic Year Selection:\*\* Allows students to explore course content across available academic years.
-
-\- \*\*Semester-Based Organization:\*\* Separates courses into first-semester and second-semester sections.
-
-\- \*\*Video Lessons:\*\* Browse lecture videos and access dedicated video playback pages.
-
-\- \*\*Lecture Recordings:\*\* Explore recorded lecture resources.
-
-\- \*\*Books \& Study Materials:\*\* Access downloadable course-related books and documents.
-
-\- \*\*Lecture Summaries:\*\* Browse supplementary summaries organized by subject and academic context.
-
-\- \*\*Previous Exams:\*\* Access downloadable past examination materials.
-
-\- \*\*Academic News:\*\* Receive announcements relevant to the student's department and study level.
-
-\- \*\*Report Submission:\*\* Upload PDF reports through the student submission interface.
-
-
-
-\### Administrative Workspace
-
-
-
-The platform also includes dedicated dashboard pages intended to support academic content administration.
-
-
-
-\- Browse academic departments and specializations.
-
-\- Navigate educational content by department, specialization, and study level.
-
-\- View registered student information.
-
-\- Browse professor records and academic assignments.
-
-\- Publish and manage academic announcements.
-
-\- Review student report submissions.
-
-\- Manage and organize educational resources through the administrative area.
-
-
-
-\---
-
-
-
-\## Technology Stack
-
-
-
-| Layer | Technologies |
-
+| Capability | Description |
 |---|---|
+| Guided registration | Collects account details and academic information through a multi-step registration flow. |
+| Account access | Session-based login, logout, and access checks on student pages. |
+| Personalized courses | Displays course lists based on the student's department and study level. |
+| Academic-year browsing | Lets students switch between available academic years. |
+| Semester organization | Separates first-semester and second-semester courses. |
+| Video lessons | Provides a course video catalogue and dedicated lesson pages. |
+| Lecture recordings | Lists audio recordings with listening and download options. |
+| Books and materials | Provides downloadable course-related documents. |
+| Summaries | Organizes supplementary study summaries by course context. |
+| Previous exams | Provides access to past examination files. |
+| Academic announcements | Displays news targeted to a department and study level. |
+| Report submission | Allows students to submit PDF reports through an upload form. |
 
-| Backend | PHP |
+### Administrative Workspace
 
+The repository includes dashboard pages for academic administration and records, including:
+
+- Navigation through departments, specializations, and study levels.
+- Academic announcement creation and management.
+- Student records and professor listings.
+- Report-submission browsing.
+- Administrative pages for navigating academic resources.
+
+> The repository contains the application pages, but the database schema and initial academic records are not included. See [Database Setup](#database-setup) before attempting to run the project.
+
+## Technology
+
+| Area | Stack |
+|---|---|
+| Server-side application | PHP |
 | Database | MySQL |
-
-| Database Access | PDO |
-
+| Database connectivity | PHP Data Objects (PDO) |
 | Frontend | HTML5, CSS3, JavaScript |
-
-| UI Framework | Bootstrap |
-
+| UI framework | Bootstrap |
 | Icons | Bootstrap Icons, Font Awesome |
-
 | Animations | Animate.css, WOW.js |
+| Local environment | Apache, XAMPP |
 
-| Local Development | Apache / XAMPP |
+### Implementation Notes
 
+- PHP renders the application pages and handles form submissions and session state.
+- MySQL stores user, academic, course, and educational-resource data.
+- PDO is used for database connectivity, including parameterized queries in key data workflows.
+- The current project is a **server-rendered PHP application**. It does not currently expose a separately documented REST API.
 
+## Application Flow
 
-\### Backend \& Database
-
-
-
-The application uses PHP for server-side request handling, session management, form processing, and dynamic page rendering.
-
-
-
-MySQL provides relational data storage, while PDO is used to establish database connections and execute database queries. Prepared statements are used throughout several application workflows.
-
-
-
-\### Frontend
-
-
-
-The user interface combines HTML, custom CSS, and JavaScript with Bootstrap components and supporting libraries.
-
-
-
-The project includes dedicated styling for its landing pages, authentication forms, course catalogs, educational resource cards, and administrative dashboards.
-
-
-
-\---
-
-
-
-\## Application Structure
-
-
-
-```text
-
-EngCloud/
-
-│
-
-├── assets/
-
-│   ├── bootstrap/
-
-│   ├── bootstrap-icons-1.10.5/
-
-│   ├── fontawesome/
-
-│   ├── animate/
-
-│   └── wow/
-
-│
-
-├── connect/
-
-│   └── connect.php
-
-│
-
-├── dashboard/
-
-│   ├── dashboard.php
-
-│   ├── dashboard2.php
-
-│   ├── dashboard3.php
-
-│   ├── dashnews.php
-
-│   ├── rep1.php
-
-│   └── ...
-
-│
-
-├── css/                  # Application stylesheets
-
-├── js/                   # Client-side JavaScript
-
-├── images/               # UI assets and illustrations
-
-│
-
-├── books/
-
-├── videos/
-
-├── summaries/
-
-├── pastEXAMS/
-
-│
-
-├── main.php              # Public landing page
-
-├── register.php          # Account registration
-
-├── register2.php         # Department selection
-
-├── stdAcc.php            # University information
-
-├── login.php             # Authentication
-
-├── logout.php            # Session termination
-
-│
-
-├── courses.php           # Course catalog
-
-├── courses2.php          # Academic year selection
-
-├── videos.php            # Video lessons
-
-├── Recordings.php        # Lecture recordings
-
-├── Books.php             # Books and documents
-
-├── summaries.php         # Course summaries
-
-├── Exams.php             # Previous examinations
-
-│
-
-├── news.php              # Academic announcements
-
-├── subrep.php            # Student report submission
-
-│
-
-└── development-log.md
-
-```
-
-
-
-\---
-
-
-
-\## Application Workflow
-
-
+The student journey follows the academic information collected during registration and the content structure used throughout the platform.
 
 ```mermaid
-
 flowchart TD
-
-&#x20;   A\["Public Landing Page"] --> B\["Student Registration"]
-
-&#x20;   B --> C\["Account Information"]
-
-&#x20;   C --> D\["Department Selection"]
-
-&#x20;   D --> E\["University Information"]
-
-&#x20;   E --> F\["Student Account"]
-
-&#x20;   F --> G\["Login"]
-
-&#x20;   G --> H\["Personalized Course Catalog"]
-
-&#x20;   H --> I\["Select Academic Year"]
-
-&#x20;   I --> J\["Browse Semester Courses"]
-
-&#x20;   J --> K\["Select Course"]
-
-&#x20;   K --> L\["Learning Resources"]
-
-&#x20;   L --> M\["Videos"]
-
-&#x20;   L --> N\["Recordings"]
-
-&#x20;   L --> O\["Books \& Summaries"]
-
-&#x20;   L --> P\["Previous Exams"]
-
+    A["Landing Page"] --> B["Student Registration"]
+    B --> C["Account Details"]
+    C --> D["Department Selection"]
+    D --> E["University Information"]
+    E --> F["Login"]
+    F --> G["Personalized Course Catalogue"]
+    G --> H["Choose Academic Year"]
+    H --> I["Choose Semester and Subject"]
+    I --> J["Learning Resources"]
+    J --> K["Videos"]
+    J --> L["Recordings"]
+    J --> M["Books and Summaries"]
+    J --> N["Previous Exams"]
+    F --> O["Academic News"]
+    F --> P["Report Submission"]
 ```
 
+## Project Structure
 
+A high-level view of the repository:
 
-The platform also provides separate administrative pages for academic content administration, announcements, student records, professor information, and report submissions.
+```text
+EngCloud/
+├── assets/             # Bootstrap and supporting frontend libraries
+├── books/              # Book-related assets
+├── connect/
+│   └── connect.php     # PDO database connection
+├── dashboard/          # Administrative pages
+├── css/                # Page and component stylesheets
+├── images/             # Logos, illustrations, and interface assets
+├── js/                 # Client-side scripts
+├── pastEXAMS/          # Exam-related assets
+├── summaries/          # Summary-related assets
+├── videos/             # Video-related assets
+│
+├── main.php             # Public landing page
+├── register.php         # Registration details
+├── register2.php        # Department selection
+├── stdAcc.php           # University information
+├── login.php            # Login
+├── logout.php           # Logout
+├── courses.php          # Course catalogue
+├── courses2.php         # Academic-year course catalogue
+├── videos.php           # Video catalogue
+├── videoPage.php        # Video lesson page
+├── Recordings.php       # Lecture recordings
+├── recordPage.php       # Recording page
+├── Books.php            # Books and materials
+├── summaries.php        # Course summaries
+├── Exams.php            # Previous exams
+├── news.php             # Academic announcements
+└── subrep.php           # Student report submission
+```
 
+## Getting Started
 
+### Requirements
 
-\---
+- PHP with the **PDO MySQL** extension enabled.
+- MySQL or MariaDB.
+- Apache web server.
+- XAMPP or an equivalent local PHP environment.
 
-
-
-\## Getting Started
-
-
-
-\### Prerequisites
-
-
-
-Make sure the following components are available:
-
-
-
-\- PHP with the PDO MySQL extension enabled.
-
-\- MySQL or MariaDB.
-
-\- Apache web server.
-
-\- XAMPP or an equivalent local PHP development environment.
-
-
-
-\### Installation
-
-
-
-\*\*1. Clone the repository\*\*
-
-
+### 1. Clone the repository
 
 ```bash
-
 git clone https://github.com/AbdooMK/EngCloud-Engineering-Learning-Platform.git
-
 ```
 
+### 2. Place it in the web root
 
-
-\*\*2. Move the project into your web server directory\*\*
-
-
-
-For XAMPP, place the cloned folder inside:
-
-
+For XAMPP on Windows, place the project folder under:
 
 ```text
-
-C:\\xampp\\htdocs\\
-
+C:\xampp\htdocs\
 ```
 
+### 3. Configure the database connection
 
-
-\*\*3. Configure the database\*\*
-
-
-
-The application currently uses the following database connection configuration in `connect/connect.php`:
-
-
+The current connection settings are in `connect/connect.php`:
 
 ```php
-
 $dsn = 'mysql:host=localhost;dbname=engcloud1';
-
 $user = 'root';
-
 $pass = '';
-
 ```
 
+Update these values to match your local MySQL configuration.
 
+### 4. Import the database
 
-Create the `engcloud1` MySQL database and configure the connection credentials according to your local environment.
+Create the `engcloud1` database and import the database schema and the academic records required by the application.
 
+**Important:** A database export, schema, and seed data are not currently included in this repository. The application cannot be fully initialized from a fresh clone until a compatible database is provided.
 
+### 5. Run the application
 
-\*\*Important:\*\* A database schema and seed-data export are not currently included in the repository. You will need the compatible database structure and initial academic data to run the application successfully.
-
-
-
-\*\*4. Start the application\*\*
-
-
-
-Start Apache and MySQL from the XAMPP Control Panel, then open:
-
-
+Start Apache and MySQL from the XAMPP Control Panel, then visit:
 
 ```text
-
 http://localhost/EngCloud-Engineering-Learning-Platform/main.php
-
 ```
 
+## Security and Production Readiness
 
+This repository reflects an academic project implementation and should not be considered production-hardened. Before deploying it publicly, review and improve the following areas:
 
-\---
+- Replace MD5 password handling with PHP's `password_hash()` and `password_verify()`.
+- Enforce administrator authorization checks on every administrative action and route; a logged-in session alone should not grant administrator privileges.
+- Validate uploaded files on the server, including MIME type, extension, size, and storage location.
+- Move database credentials out of source code and use environment-based configuration.
+- Escape dynamic output to reduce cross-site scripting (XSS) risks.
+- Add CSRF protection to state-changing forms.
+- Provide a versioned database schema and reproducible seed data.
 
+## Project Status
 
+EngCloud is an academic web application demonstrating a complete set of core e-learning workflows, including student registration, course browsing, educational-resource access, announcements, report submission, and administrative pages.
 
-\## Project Architecture
+The codebase can be extended with stronger authorization, improved validation, database migrations, and a more modular application structure.
 
+## Repository
 
-
-EngCloud currently follows a traditional PHP application structure:
-
-
-
-\- \*\*Presentation Layer:\*\* HTML templates, CSS, JavaScript, and Bootstrap.
-
-\- \*\*Application Layer:\*\* PHP pages handling authentication, sessions, form submissions, and business workflows.
-
-\- \*\*Data Access Layer:\*\* PDO-based MySQL connections and SQL queries.
-
-\- \*\*Persistence Layer:\*\* Relational MySQL tables for users, departments, specializations, courses, professors, educational materials, announcements, and submissions.
-
-
-
-The current implementation uses server-rendered PHP pages and standard HTTP form submissions rather than a separately documented REST API.
-
-
-
-\---
-
-
-
-\## Development Notes
-
-
-
-This repository represents the implementation of an engineering-focused learning platform with student-facing and administrative workflows.
-
-
-
-The codebase is an ongoing development project. Before production deployment, several areas should receive additional attention:
-
-
-
-\- Replace legacy MD5 password handling with PHP's `password\_hash()` and `password\_verify()`.
-
-\- Strengthen authorization checks across all administrative routes.
-
-\- Add server-side validation for uploaded files, including MIME type, file extension, and upload size.
-
-\- Move database credentials into environment-based configuration.
-
-\- Include a database schema and reproducible seed data.
-
-\- Improve input validation and output escaping across dynamic pages.
-
-
-
-These improvements are important for a more secure, maintainable, and production-ready application.
-
-
-
-\---
-
-
-
-\## Repository
-
-
-
-\*\*GitHub:\*\* \[EngCloud – Engineering Learning Platform](https://github.com/AbdooMK/EngCloud-Engineering-Learning-Platform)
-
-
-
-
-
+<p align="center">
+  <a href="https://github.com/AbdooMK/EngCloud-Engineering-Learning-Platform">
+    <strong>View EngCloud on GitHub →</strong>
+  </a>
+</p>
